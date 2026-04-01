@@ -1,0 +1,44 @@
+[
+{
+  "directory": "F:/files/gametest/work/4.1snake/build",
+  "command": "F:\\files\\path\\winlibs-x86_64-posix-seh-gcc-14.2.0-mingw-w64ucrt-12.0.0-r2\\mingw64\\bin\\g++.exe   -g -std=c++17 -o CMakeFiles\\snake.dir\\src\\main.cpp.obj -c F:\\files\\gametest\\work\\4.1snake\\src\\main.cpp",
+  "file": "F:/files/gametest/work/4.1snake/src/main.cpp",
+  "output": "CMakeFiles/snake.dir/src/main.cpp.obj"
+},
+{
+  "directory": "F:/files/gametest/work/4.1snake/build",
+  "command": "F:\\files\\path\\winlibs-x86_64-posix-seh-gcc-14.2.0-mingw-w64ucrt-12.0.0-r2\\mingw64\\bin\\g++.exe   -g -std=c++17 -o CMakeFiles\\snake.dir\\src\\Game.cpp.obj -c F:\\files\\gametest\\work\\4.1snake\\src\\Game.cpp",
+  "file": "F:/files/gametest/work/4.1snake/src/Game.cpp",
+  "output": "CMakeFiles/snake.dir/src/Game.cpp.obj"
+},
+{
+  "directory": "F:/files/gametest/work/4.1snake/build",
+  "command": "F:\\files\\path\\winlibs-x86_64-posix-seh-gcc-14.2.0-mingw-w64ucrt-12.0.0-r2\\mingw64\\bin\\g++.exe   -g -std=c++17 -o CMakeFiles\\snake.dir\\src\\Snake.cpp.obj -c F:\\files\\gametest\\work\\4.1snake\\src\\Snake.cpp",
+  "file": "F:/files/gametest/work/4.1snake/src/Snake.cpp",
+  "output": "CMakeFiles/snake.dir/src/Snake.cpp.obj"
+},
+{
+  "directory": "F:/files/gametest/work/4.1snake/build",
+  "command": "F:\\files\\path\\winlibs-x86_64-posix-seh-gcc-14.2.0-mingw-w64ucrt-12.0.0-r2\\mingw64\\bin\\g++.exe   -g -std=c++17 -o CMakeFiles\\snake.dir\\src\\Food.cpp.obj -c F:\\files\\gametest\\work\\4.1snake\\src\\Food.cpp",
+  "file": "F:/files/gametest/work/4.1snake/src/Food.cpp",
+  "output": "CMakeFiles/snake.dir/src/Food.cpp.obj"
+},
+{
+  "directory": "F:/files/gametest/work/4.1snake/build",
+  "command": "F:\\files\\path\\winlibs-x86_64-posix-seh-gcc-14.2.0-mingw-w64ucrt-12.0.0-r2\\mingw64\\bin\\g++.exe   -g -std=c++17 -o CMakeFiles\\snake.dir\\src\\Renderer.cpp.obj -c F:\\files\\gametest\\work\\4.1snake\\src\\Renderer.cpp",
+  "file": "F:/files/gametest/work/4.1snake/src/Renderer.cpp",
+  "output": "CMakeFiles/snake.dir/src/Renderer.cpp.obj"
+},
+{
+  "directory": "F:/files/gametest/work/4.1snake/build",
+  "command": "F:\\files\\path\\winlibs-x86_64-posix-seh-gcc-14.2.0-mingw-w64ucrt-12.0.0-r2\\mingw64\\bin\\g++.exe   -g -std=c++17 -o CMakeFiles\\snake.dir\\src\\Input.cpp.obj -c F:\\files\\gametest\\work\\4.1snake\\src\\Input.cpp",
+  "file": "F:/files/gametest/work/4.1snake/src/Input.cpp",
+  "output": "CMakeFiles/snake.dir/src/Input.cpp.obj"
+},
+{
+  "directory": "F:/files/gametest/work/4.1snake/build",
+  "command": "F:\\files\\path\\winlibs-x86_64-posix-seh-gcc-14.2.0-mingw-w64ucrt-12.0.0-r2\\mingw64\\bin\\g++.exe   -g -std=c++17 -o CMakeFiles\\snake.dir\\src\\SaveSystem.cpp.obj -c F:\\files\\gametest\\work\\4.1snake\\src\\SaveSystem.cpp",
+  "file": "F:/files/gametest/work/4.1snake/src/SaveSystem.cpp",
+  "output": "CMakeFiles/snake.dir/src/SaveSystem.cpp.obj"
+}
+]

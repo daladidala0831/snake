@@ -1,0 +1,3 @@
+F:/files/gametest/work/4.1snake/build/CMakeFiles/snake.dir
+F:/files/gametest/work/4.1snake/build/CMakeFiles/edit_cache.dir
+F:/files/gametest/work/4.1snake/build/CMakeFiles/rebuild_cache.dir
